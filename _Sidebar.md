@@ -1,2 +1,2 @@
 * [Home](Home)
-* [Meeting Notes](protocols)
+* [Meeting Notes](meeting-notes)
